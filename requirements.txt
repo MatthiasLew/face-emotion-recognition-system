@@ -1,0 +1,6 @@
+opencv-python
+numpy
+deepface
+pillow
+tensorflow
+tf-keras
